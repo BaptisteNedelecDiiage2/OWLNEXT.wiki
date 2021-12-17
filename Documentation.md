@@ -8,4 +8,4 @@ Et enfin la dernière partie j'ai créer une méthode capable de regarde le plus
 # Documentation de déploiement 
 Afin que le déploiement en local ce passe parfaitement il faut d'abord créer un fichier .txt et récupérer sont lien (exemple:@"E:\Diiage\CSharpBDDJson.txt") afin que les données en json puissent s'écrire et servir de BDD ensuite remplacer ce lien dans la page "RatePairsRepository.cs" et modifier la valeur de la variable fileName.
 
-### PS : L'API  IBAN First n'était plus requêtable en ce vendredi après-midi (env 17h15)
+### PS : L'API  IBAN First n'était plus requêtable en ce vendredi après-midi (env 17h15) je n'ai donc pas pu réalise mes derniers tests
